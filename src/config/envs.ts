@@ -6,8 +6,8 @@ interface EnvVars {
     STRIPE_SECRET: string;
     STRIPE_ENDPOINT_SECRET: string;
     STRIPE_ENDPOINT_SECRET_TEST: string;
-    SUCCESS_URL: string;
-    CANCEL_URL: string;
+    STRIPE_SUCCESS_URL: string;
+    STRIPE_CANCEL_URL: string;
 }
 
 const envsSchema = joi.object({
@@ -15,8 +15,8 @@ const envsSchema = joi.object({
     STRIPE_SECRET: joi.string().required(),
     STRIPE_ENDPOINT_SECRET: joi.string().required(),
     STRIPE_ENDPOINT_SECRET_TEST: joi.string().required(),
-    SUCCESS_URL: joi.string().required(),
-    CANCEL_URL: joi.string().required(),
+    STRIPE_SUCCESS_URL: joi.string().required(),
+    STRIPE_CANCEL_URL: joi.string().required(),
 })
     .unknown(true);
 
@@ -33,6 +33,6 @@ export const envs = {
     stripeSecret: envVars.STRIPE_SECRET,
     stripeEndpointSecret: envVars.STRIPE_ENDPOINT_SECRET,
     stripeEndpointSecretTest: envVars.STRIPE_ENDPOINT_SECRET_TEST,
-    successUrl: envVars.SUCCESS_URL,
-    cancelUrl: envVars.CANCEL_URL
+    stripeSuccessUrl: envVars.STRIPE_SUCCESS_URL,
+    stripeCancelUrl: envVars.STRIPE_CANCEL_URL
 }

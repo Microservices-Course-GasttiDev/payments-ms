@@ -34,8 +34,8 @@ export class PaymentsService {
 
             line_items: lineItems,
             mode: 'payment',
-            success_url: envs.successUrl,
-            cancel_url: envs.cancelUrl
+            success_url: envs.stripeSuccessUrl,
+            cancel_url: envs.stripeCancelUrl
         });
 
         return session;
